@@ -7,7 +7,8 @@ Component | dotcom | dotorg | Current happychat-client
 Distribution | As it is / As a extension | As a plugin | JS Bundle
 Authentication | Relies on Calypso (token through cookie) | TBD | Oauth 
 UI ([see](https://github.com/Automattic/happychat/issues/333#issuecomment-301710286)) | Chat-in-sidebar and panel mode | Panel mode  | Panel mode
-HTML Node  | Given through React | TBD (provided by the user at config / use a floating buble) | Given through API Happychat.renderTo( node )
+HTML Node  | Given through React | TBD - provided by the user at config / use a floating buble? | Given through API Happychat.renderTo( node )
+CSS | Integrated with Calypso | TBD - Namespace it to avoid conflicts? [see](https://calypsop2.wordpress.com/2017/06/20/calypsowp-admin-isomorphic-extensions/) | -
 Show if | Paying dotcom customer | Paying woocommerce customer | - 
 Bootstrap | React and Redux is given | Bootstrap React and Redux | Bootstrap React and Redux
 State: user | From a existing Calypso selector | From a wpcom request | From a wpcom request

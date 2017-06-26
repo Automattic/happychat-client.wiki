@@ -13,3 +13,4 @@ Bootstrap | React and Redux is given | Bootstrap React and Redux | Bootstrap Rea
 Authentication | Relies on Calypso (token through cookie) | TBD | Oauth 
 State: user | From a existing Calypso selector | From a wpcom request | From a wpcom request
 i18n ([see](https://teamlunap2.wordpress.com/2017/02/27/wip-create-a-plugin-interface/#comment-1092)) | i18n project, server side | TBD | TBD
+User events | Middleware | - | Using the API.

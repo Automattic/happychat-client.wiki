@@ -40,7 +40,7 @@ Distribution ([see](https://calypsop2.wordpress.com/2017/06/20/calypsowp-admin-i
 Show if | Paying dotcom customer. | Paying woocommerce customer.
 Environment | React and Redux is provided. | Needs to bootstrap React and Redux.
 Redux state | From a existing Calypso selector | From a wpcom request
-Maintain state accross page navigation | Single Page App | TBD - Mechanism that uses the localStorage?
+Maintain state accross page navigation | Single Page App | TBD - Mechanism that uses the localStorage? Or maybe just alert the user that if he navigates away, the chat will be ended.
 Authentication | Relies on Calypso (token through cookie). | Oauth. In woocommerce.com users log in with WP.com credentials. After that a token is available in the usermeta field `wp_woocommerce_wpcom_signin_access_token`. See [this slack combo](https://a8c.slack.com/archives/C4E0DVDB2/p1498673767353928) I needed to whitelist `woocommerce.dev` in the oauth app. Will do the same for `staging` and `production`.
 i18n ([see](https://teamlunap2.wordpress.com/2017/02/27/wip-create-a-plugin-interface/#comment-1092)) | i18n project, server side | TBD
 Send user events to HUD | Through middleware | TBD

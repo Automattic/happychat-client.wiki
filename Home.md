@@ -33,6 +33,7 @@ Map of the knowns/unknowns at the moment.
 
 Component | dotcom (Calypso)| dotorg (woocommerce.com)
 --- | --- | ---
+API/Protocol updates | -- | How we do them across different products (Calypso, WC.com, Woo & JP core plugins)
 UI mode ([see](https://github.com/Automattic/happychat/issues/333#issuecomment-301710286)) | Chat-in-sidebar & panel mode. | Panel mode.
 CSS/JS bundle ([see](https://calypsop2.wordpress.com/2017/06/20/calypsowp-admin-isomorphic-extensions/)) | Integrated with Calypso. | TBD - We will need to extract/refactor how things are in Calypso to avoid an enormous bundle with unnecessary dependencies.
 HTML Node  | Given through React | Given through [Happychat.renderTo( node )](https://github.com/Automattic/happychat-client/blob/master/src/api.js#L18). The current demo use the <body> tag itself. Is there a common node every theme have?
